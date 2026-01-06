@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Welcome to my simple calculator page!</h2>
+    <p id="numbers"></p>
+    <p id="result"></p>
+    <script>
+        // Step 1: Get two numbers using prompt
+        let num1 = Number(prompt("Enter the first number:"));
+        let num2 = Number(prompt("Enter the second number:"));
+        // Step 2: Perform operations
+        let sum = num1 + num2;
+        // Step 3: Display numbers and results using document.write()
+        // Display the numbers
+        document.write("Numbers: " + num1 + " and " + num2);
+        document.write("<br>");
+        // Display the sum
+        document.write("Sum: " + sum);
+        document.write("<br>");
+        // Step 4: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2 + "<br>";
+        // Display the sum
+        document.getElementById("result").innerHTML =
+        "Sum: " + sum +  "<br>";
+
+        // Step 5: Perform  2nd operations
+        let diff = num1 - num2;
+        // Display the difference
+        document.write("Difference: " + diff);
+        document.write("<br>");
+        // Step 6: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2 + "<br>";
+        // Display the difference
+        document.getElementById("result").innerHTML =
+        "Difference: " + diff + "<br>";
+
+        // Step 7: Perform 3rd operations
+        let prod = num1 * num2;
+        // Display the difference
+        document.write("Product: " + prod);
+        document.write("<br>");
+        // Step 8: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2 + "<br>";
+        // Display the product
+        document.getElementById("result").innerHTML =
+        "Product: " + prod + "<br>";
+
+        // Step 9: Perform 4th operations
+        let quo = num1 / num2;
+        // Display the difference
+        document.write("Quotient: " + quo);
+        document.write("<br>");
+        // Step 10: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2 + "<br>";
+        // Display the quotient
+        document.getElementById("result").innerHTML =
+        "Quotient: " + quo + "<br>";
+
+         // Step 11: Perform 5th operations
+        let mod = num1 % num2;
+        // Display the difference
+        document.write("Remainder: " + mod);
+        document.write("<br>");
+        // Step 12: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2 + "<br>";
+        // Display all the results
+        document.getElementById("result").innerHTML =
+        "Sum: " + sum +  "<br>" + "Difference: " + diff + "<br>" + "Product: " + prod + "<br>" + "Quotient: " + quo + "<br>" + "Remainder: " + mod + "<br>";
+    </script>
+</body>
+</html>
